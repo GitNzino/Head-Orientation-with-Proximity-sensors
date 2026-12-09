@@ -18,8 +18,8 @@ All recordings come from one healthy subject. They contain only distances and an
 ## Quick start
 
 ```bash
-git clone https://github.com/<user>/<repository>.git
-cd <repository>
+git clone https://github.com/GitNzino/Head-Orientation-with-Proximity-sensors.git
+cd Head-Orientation-with-Proximity-sensors
 pip install -r requirements.txt
 cd code
 python sensitivity.py              # Table II
