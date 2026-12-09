@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite the paper below."
+title: "Contact-free head-orientation estimation with a multizone ToF sensor array: data and code"
+type: dataset
+authors:
+  - family-names: Baglieri
+    given-names: Lorenzo
+    affiliation: Politecnico di Torino
+  - family-names: Tagliavini
+    given-names: Luigi
+    affiliation: Politecnico di Torino
+  - family-names: Botta
+    given-names: Andrea
+    affiliation: Politecnico di Torino
+  - family-names: Toccaceli
+    given-names: Lorenzo
+    affiliation: Politecnico di Torino
+  - family-names: Matsuura
+    given-names: Daisuke
+    affiliation: Institute of Science Tokyo
+  - family-names: Kobayashi
+    given-names: Tsune
+    affiliation: JTEKT Corporation and Institute of Science Tokyo
+  - family-names: Quaglia
+    given-names: Giuseppe
+    affiliation: Politecnico di Torino
+keywords:
+  - time-of-flight
+  - proximity sensor array
+  - head-orientation estimation
+  - LSTM
+  - hands-free wheelchair control
+  - assistive technology
+preferred-citation:
+  type: article
+  title: "Contact-Free Head-Orientation Estimation for Hands-Free Wheelchair Control Using a Multizone Time-of-Flight Proximity Sensor Array and a Recurrent Neural Network"
+  journal: "IEEE Sensors Journal"
+  status: submitted
+  authors:
+    - family-names: Baglieri
+      given-names: Lorenzo
+    - family-names: Tagliavini
+      given-names: Luigi
+    - family-names: Botta
+      given-names: Andrea
+    - family-names: Toccaceli
+      given-names: Lorenzo
+    - family-names: Matsuura
+      given-names: Daisuke
+    - family-names: Kobayashi
+      given-names: Tsune
+    - family-names: Quaglia
+      given-names: Giuseppe
