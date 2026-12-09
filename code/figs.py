@@ -2,7 +2,7 @@
 import os as _os; HERE=_os.path.dirname(_os.path.abspath(__file__)); ROOT=_os.path.join(HERE,'..')
 import numpy as np, pandas as pd, json, os
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
-B=_os.path.join(ROOT,'data','online'); J=json.load(open(_os.path.join(ROOT,'results','val_bags.json'))); FIG=_os.path.join(ROOT,'figures')
+B=_os.path.join(ROOT,'data','online'); J=json.load(open(_os.path.join(ROOT,'results','val_bags.json'))); FIG=_os.path.join(ROOT,'figures'); _os.makedirs(FIG,exist_ok=True)
 plt.rcParams.update({'font.family':'Liberation Serif','mathtext.fontset':'cm','font.size':8,'axes.linewidth':0.6,'lines.linewidth':0.9,'pdf.fonttype':42})
 REF='#222222'; EST='#1f6fb2'
 lab={'pitch':r'Pitch $\vartheta$ [deg]','roll':r'Roll $\gamma$ [deg]','yaw':r'Yaw $\phi$ [deg]'}
